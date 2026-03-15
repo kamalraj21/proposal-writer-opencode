@@ -1,0 +1,22 @@
+# OpenCode CBPS Proposal Assistant
+
+## GitIgnore
+
+# API Keys - NEVER commit actual keys
+opencode.json
+*.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak

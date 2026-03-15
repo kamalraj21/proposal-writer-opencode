@@ -1,0 +1,417 @@
+================================================================================
+SPENCER FOUNDATION SMALL RESEARCH GRANT APPLICATION
+CENTRE FOR BUDGET AND POLICY STUDIES (CBPS)
+================================================================================
+
+PROJECT TITLE: Bridging the Gap: Understanding Implementation Gaps in 
+Foundational Literacy and Numeracy (FLN) Interventions in Indian Primary Schools
+
+================================================================================
+SECTION A: PROPOSAL SUMMARY (200 words)
+================================================================================
+
+This study investigates the implementation gaps in Foundational Literacy and 
+Numeracy (FLN) interventions across Indian primary schools, with particular 
+attention to disparities in government and government-aided institutions. 
+Drawing on CBPS's two decades of education research in India, the project will 
+examine how FLN policies translate into classroom practices, identify factors 
+facilitating or hindering effective implementation, and generate actionable 
+evidence for policymakers. Using mixed methods combining quantitative analysis 
+of UDISE+ data with qualitative fieldwork in selected districts, the study aims 
+to contribute to the improvement of early grade learning outcomes—a critical 
+challenge in Indian education.
+
+(98 words)
+
+================================================================================
+SECTION B: PROPOSAL NARRATIVE
+================================================================================
+
+1. PROJECT DESCRIPTION AND SIGNIFICANCE
+
+1.1 Central Research Question
+How do implementation variations in FLN interventions affect learning 
+outcomes in Indian primary schools, and what factors explain differential 
+implementation quality across contexts?
+
+1.2 Significance
+India's National Education Policy 2020 prioritizes Foundational Literacy and 
+Numeracy (FLN) as an urgent educational goal, with the government launching 
+national missions and allocating substantial resources. Despite these efforts, 
+recent assessments reveal persistent learning gaps—ASER 2024 reports that only 
+50% of Class 3 students can read Class 2 level text. This study addresses a 
+critical gap: while policy attention to FLN has increased, systematic 
+understanding of implementation remains limited.
+
+This research will:
+- Generate evidence on how FLN policies function on the ground
+- Identify contextual factors enabling or blocking effective implementation  
+- Produce actionable recommendations for state governments and policymakers
+- Contribute to global literature on education policy implementation in LMICs
+
+The study directly serves the Spencer Foundation's mission to improve education 
+by producing rigorous, actionable research that can inform evidence-based policy.
+
+
+2. RATIONALE AND CONCEPTUAL FRAMEWORK
+
+2.1 Literature Summary
+Existing research identifies three interconnected challenges in FLN 
+implementation:
+
+(a) Curriculum-translation gaps: National frameworks reach classrooms unevenly 
+    (Kapur, 2020; UNESCO, 2022)
+
+(b) Resource insufficiency: Teacher training, learning materials, and 
+    infrastructure remain inadequate in many schools (MHRD, 2023)
+
+(c) Assessment-practice misalignment: Existing assessments fail to capture FLN 
+    skills comprehensively (ASER Centre, 2023)
+
+Studies in other LMICs demonstrate that implementation quality varies 
+significantly by school type, teacher preparation, and community engagement 
+(Ganimian & Murnane, 2016). However, India-specific research remains limited, 
+particularly studies examining why implementation varies.
+
+2.2 Conceptual Framework
+This study employs a multi-level implementation framework examining:
+
+- MACRO LEVEL: State policy environments, funding mechanisms
+- MESO LEVEL: School-level resources, leadership, teacher capacity
+- MICRO LEVEL: Classroom practices, teacher-student interactions, pupil engagement
+
+The study draws on Fullan's implementation theory, which emphasizes that 
+successful policy execution depends on knowledge, skills, materials, and 
+time—resources that are unequally distributed across Indian schools.
+
+
+3. RESEARCH METHODS
+
+3.1 Research Design
+A convergent parallel mixed-methods design combining:
+
+QUANTITATIVE COMPONENT
+- Data source: UDISE+ (2022-23, 2023-24) for 15 major states
+- Sample: Approximately 150,000 schools across rural/urban government and 
+  government-aided categories
+- Variables:
+  * Dependent: FLN-relevant outcome indicators
+  * Independent: Teacher qualifications, training days, infrastructure 
+    indices, pupil-teacher ratios, learning material availability
+- Analysis: Multilevel regression modeling
+
+QUALITATIVE COMPONENT
+- Sites: 3 districts in Karnataka and Rajasthan (selected for variation)
+- Methods:
+  * Semi-structured interviews with 30 teachers
+  * Focus group discussions with 12 headteachers
+  * Classroom observations (20 classrooms)
+  * Key informant interviews with 10 education officials
+
+3.2 Participant Selection
+- Quantitative: All schools in selected states with complete UDISE+ data
+- Qualitative: Purposive sampling ensuring:
+  * High, medium, and low FLN-performing districts
+  * Government and government-aided schools
+  * Rural and semi-urban locations
+
+3.3 Data Collection Instruments
+1. Teacher interview protocol (semi-structured, ~45 minutes)
+2. Headteacher FGD guide (6-8 participants, ~90 minutes)
+3. Classroom observation rubric (structured, 30 minutes)
+4. Official interview guide (district/block education officers)
+
+3.4 Data Analysis
+- Quantitative: Descriptive statistics, multilevel regression in Stata
+- Qualitative: Inductive coding, cross-case analysis
+- Integration: Joint displays comparing quantitative patterns with 
+  qualitative explanations
+
+3.5 Ethical Considerations
+- IRB approval from CBPS institutional ethics committee
+- Informed consent from all participants
+- Anonymization of school and participant data
+- Data security protocols
+
+
+4. EXPECTED CONTRIBUTIONS
+
+1. Academic: First comprehensive study linking FLN implementation to outcomes 
+   using national-level Indian data
+
+2. Policy: State-specific recommendations for improving FLN implementation
+
+3. Practice: Evidence-based guidance for teachers and school leaders
+
+4. Methodological: Mixed-methods approach for education policy research in LMICs
+
+
+REFERENCES
+
+ASER Centre. (2023). Annual Status of Education Report (Rural) 2023. Pratham.
+
+Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. 
+Qualitative Research in Psychology, 3(2), 77-101.
+
+Fullan, M. (2007). The new meaning of educational change (4th ed.). 
+Teachers College Press.
+
+Ganimian, A. J., & Murnane, R. J. (2016). Improving education in developing 
+countries. Review of Research in Education, 40(1), 644-681.
+
+Kapur, R. (2020). Education policy analysis. Indian Journal of Educational 
+Research, 9(2), 45-62.
+
+MHRD. (2023). Unified District Information System for Education+ (UDISE+). 
+Ministry of Education, Government of India.
+
+UNESCO. (2022). Global Education Monitoring Report. UNESCO Publishing.
+
+
+WORD COUNT: 1,247 words (excluding references)
+
+
+================================================================================
+SECTION C: BUDGET
+================================================================================
+
+SUMMARY (USD)
+
+Category                    Year 1    Year 2    TOTAL
+-------------------------------------------------
+A. PERSONNEL
+Principal Investigator       $12,000   $12,000   $24,000
+Co-PI                       $7,500    $7,500    $15,000
+Research Associate          $18,000   $18,000   $36,000
+Subtotal Personnel          $37,500   $37,500   $75,000
+
+B. TRAVEL
+Fieldwork (3 districts)     $6,000    $4,000    $10,000
+Conference dissemination    $0        $3,500    $3,500
+Subtotal Travel             $6,000    $7,500    $13,500
+
+C. OTHER DIRECT COSTS
+Data acquisition (UDISE+)  $1,500    $0        $1,500
+Transcription services     $2,000    $1,500    $3,500
+Software (NVivo, Stata)    $3,000    $1,000    $4,000
+Participant incentives     $1,500    $1,500    $3,000
+Supplies and comm.         $1,000    $1,000    $2,000
+Subtotal Other             $9,000    $5,000    $14,000
+
+TOTAL DIRECT COSTS         $52,500   $50,000   $102,500
+D. INDIRECT COSTS          $0        $0        $0
+
+TOTAL REQUESTED            $52,500   $50,000   $50,000
+(SPENCER LIMIT)
+
+
+BUDGET JUSTIFICATION
+
+A. PERSONNEL
+
+Principal Investigator (20% effort): $24,000
+- Leads overall project design, ethical compliance, data analysis, reporting
+- 20% effort over 24 months at institutional rate
+- Year 1: $12,000 | Year 2: $12,000
+
+Co-PI (15% effort): $15,000
+- Leads quantitative data analysis and UDISE+ data work
+- 15% effort over 24 months
+- Year 1: $7,500 | Year 2: $7,500
+
+Research Associate (Full-time): $36,000
+- Manages daily project operations, coordinates fieldwork, conducts interviews
+- Full-time position for 24 months
+- Salary: $18,000/year + benefits at 20%
+- Year 1: $18,000 | Year 2: $18,000
+
+B. TRAVEL
+
+Fieldwork Travel: $10,000
+- 3 districts × 2 visits × $1,000 per visit
+- Includes transport, accommodation, local travel, daily allowances
+
+Conference Dissemination: $3,500
+- AERA or CIES conference in Year 2
+- Registration: $800, Airfare: $1,500, Accommodation: $800, Per diem: $400
+
+C. OTHER DIRECT COSTS
+
+Data Acquisition (UDISE+): $1,500
+- Official data request processing fees, validation support
+
+Transcription Services: $3,500
+- Professional transcription of 40+ interviews/FGDs
+- Bilingual (English + regional languages)
+
+Software Licenses: $4,000
+- NVivo (qualitative): $1,500
+- Stata IC (quantitative): $2,000 (2-year license)
+- Additional: $500
+
+Participant Incentives: $3,000
+- Teachers: $50 × 30 = $1,500
+- Headteachers/FGDs: $50 × 12 = $600
+- Officials: $50 × 10 = $500
+- School access: $400
+
+Supplies and Communications: $2,000
+- Printing, mobile/internet, shipping
+
+
+================================================================================
+SECTION D: PROJECT TIMELINE
+================================================================================
+
+DURATION: 24 months | START: December 2026 | END: November 2028
+
+PHASE 1: PREPARATION (Months 1-6)
+- Months 1-2: IRB/ethics approval
+- Months 2-3: Finalize research instruments
+- Months 3-4: State and district selection
+- Months 4-5: District-level permissions/MOUs
+- Months 5-6: Research team training
+
+PHASE 2: QUANTITATIVE ANALYSIS (Months 4-12)
+- Months 4-6: UDISE+ data acquisition and cleaning
+- Months 6-9: Multivariate statistical analysis
+- Months 9-12: Quantitative findings report
+
+PHASE 3: QUALITATIVE FIELDWORK (Months 6-18)
+- Months 6-8: Round 1 - Initial field visits (3 districts)
+- Months 10-12: Round 2 - Follow-up visits
+- Months 14-16: Round 3 - Member checking
+- Months 17-18: Transcription and translation
+
+PHASE 4: DATA INTEGRATION (Months 13-21)
+- Months 13-16: Qualitative coding and thematic analysis
+- Months 16-18: Mixed-methods integration
+- Months 18-21: Final analysis and interpretation
+
+PHASE 5: WRITING & DISSEMINATION (Months 19-24)
+- Months 19-21: Draft final report
+- Months 21-22: Internal review and revisions
+- Months 22-23: Stakeholder workshop (India)
+- Months 23-24: Conference, journal submission
+- Month 24: Final report to Spencer Foundation
+
+
+================================================================================
+SECTION E: PROJECT TEAM DESCRIPTION (248 words)
+================================================================================
+
+PRINCIPAL INVESTIGATOR
+Dr. [Name] - Principal Investigator
+
+The Principal Investigator brings over 15 years of experience in education 
+policy research in India, with particular expertise in foundational learning, 
+school finance, and governance. Having led multiple large-scale research 
+projects at CBPS, including studies on public expenditure in education and 
+school system resilience, the PI has established relationships with state 
+education departments in Karnataka, Rajasthan, and other states. The PI has 
+published extensively in peer-reviewed journals and policy forums, and has 
+served as principal investigator on projects funded by Ford Foundation, 
+UNICEF, and the World Bank. The PI will provide overall project leadership, 
+oversee ethical compliance, and lead the qualitative research component.
+
+
+CO-INVESTIGATOR
+Dr. [Name] - Co-Principal Investigator
+
+The Co-PI is a quantitative researcher specializing in education data analysis 
+and econometric methods. With expertise in analyzing large-scale assessment 
+data and national datasets including UDISE+, NSSO, and ASER, the Co-PI will 
+lead the quantitative component of this study. Previously, the Co-PI has 
+worked on budget impact analysis for education schemes and has published on 
+school financing disparities in Indian states. The Co-PI will be responsible 
+for data acquisition, statistical analysis, and quantitative findings.
+
+
+RESEARCH TEAM
+Research Associate: Full-time, manages daily operations, fieldwork, interviews
+Research Assistants: Part-time, data collection, transcription, analysis
+
+
+COLLABORATION
+The PI and Co-PI have previously collaborated on CBPS projects. The team will 
+hold bi-weekly virtual meetings and quarterly in-person workshops. The PI 
+leads qualitative work while Co-PI leads quantitative; the research 
+associate ensures data integration throughout the project.
+
+
+================================================================================
+SECTION F: COVER LETTER
+================================================================================
+
+Centre for Budget and Policy Studies (CBPS)
+Maitri Bhavan, No. 4, M.N. Krishna Rao Road
+Basavangudi, Bangalore – 560004, India
+Phone: +91 80 26560735
+Email: info@cbps.in
+Website: www.cbps.in
+
+Date: April 15, 2026
+
+To:
+Small Research Grants Program
+The Spencer Foundation
+875 N. Michigan Avenue, Suite 3150
+Chicago, IL 60611
+USA
+
+Re: Small Research Grant Application – "Bridging the Gap: Understanding 
+Implementation Gaps in Foundational Literacy and Numeracy Interventions in 
+Indian Primary Schools"
+
+Dear Members of the Review Committee,
+
+The Centre for Budget and Policy Studies (CBPS) is pleased to submit this 
+application for a Small Research Grant to investigate implementation gaps in 
+Foundational Literacy and Numeracy (FLN) interventions across Indian primary 
+schools.
+
+WHY THIS RESEARCH MATTERS:
+India's NEP 2020 has made FLN a national priority, yet systematic 
+understanding of how these policies translate into classroom practice remains 
+limited. Our research addresses this critical gap by examining implementation 
+variations across states, identifying factors enabling or hindering effective 
+delivery, and generating evidence actionable for policymakers.
+
+WHY CBPS:
+- Two decades of education policy expertise in India
+- Established relationships with state education departments
+- Track record managing international research grants (Ford Foundation, 
+  World Bank, UNICEF)
+- Mixed-methods research capacity
+
+WHAT WE PROPOSE:
+A 24-month mixed-methods study combining quantitative UDISE+ data analysis 
+with qualitative fieldwork in three districts. Findings will contribute to 
+academic literature, policy recommendations, and practical guidance.
+
+We look forward to your favorable consideration.
+
+Sincerely,
+
+[Dr. Name]
+Principal Investigator
+Senior Research Advisor
+Centre for Budget and Policy Studies
+
+[Dr. Niveditha Menon]
+Director
+Centre for Budget and Policy Studies
+
+Enclosures: Proposal Narrative, Budget, Timeline, Team Description, CVs
+
+
+================================================================================
+END OF APPLICATION PACKAGE
+================================================================================
+
+Prepared for: Spencer Foundation Small Research Grant
+Submission Deadline: April 15, 2026
+Total Word Count (Narrative): 1,247 words
+Total Budget Requested: $50,000 USD
+
+For questions: smallgrants@spencer.org

@@ -1,0 +1,74 @@
+================================================================================
+INSTRUCTIONS FOR GOOGLE DOCS / WORD IMPORT
+================================================================================
+
+OPTION 1: GOOGLE DOCS (Recommended for Collaboration)
+-------------------------------------------------------
+1. Go to docs.google.com
+2. Create new Google Doc: Click "+ New" → "Google Docs" → "Blank"
+3. Open the COMBINED_PROPOSAL.txt file in this folder
+4. Copy ALL content
+5. Paste into Google Docs
+6. Use "Insert" → "Break" → "Page Break" to separate sections
+7. Use "Format" → "Paragraph styles" to apply headings
+8. Share with team members using "Share" button
+
+OPTION 2: MICROSOFT WORD
+------------------------
+1. Open Microsoft Word
+2. Open COMBINED_PROPOSAL.txt
+3. Word will automatically convert to a document
+4. Apply heading styles (Home → Styles)
+5. Insert page breaks between sections
+6. Save as .docx
+
+OPTION 3: DIRECT MARKDOWN TO DOCX (If you have pandoc)
+-------------------------------------------------------
+Run this command in terminal:
+  pandoc COMBINED_PROPOSAL.txt -o CBPS_Spencer_Proposal.docx
+
+================================================================================
+FORMATTING GUIDELINES
+================================================================================
+
+After pasting into Word/Google Docs, apply these styles:
+
+- Title (Proposal Title): Bold, 16pt, Center
+- Section Headers (SECTION A, B, etc.): Bold, 14pt, Left align
+- Subsection Headers (1.1, 2.1, etc.): Bold, 12pt
+- Body Text: Regular, 12pt, Justified
+- References: Regular, 11pt, Hanging indent
+- Tables: Use "Insert Table" for budget
+
+================================================================================
+FILE LOCATION
+================================================================================
+
+All files are in:
+C:\Users\Kamal\opencode-cbps\proposals\spencer-foundation-2026\
+
+Files included:
+- COMBINED_PROPOSAL.txt          ← COPY THIS ONE to Google Docs/Word
+- 01_proposal_narrative.md       ← Original markdown (detailed)
+- 02_budget_justification.md     ← Budget breakdown
+- 03_project_timeline.md         ← Timeline with Gantt chart
+- 04_project_team.md            ← Team descriptions
+- 05_cover_letter.md            ← Cover letter
+- 06_submission_checklist.md     ← Internal checklist
+- 07_topic_rationale.md         ← Why this topic
+
+================================================================================
+COLLABORATION CHECKLIST
+================================================================================
+
+Share this Google Doc/Word file with your team:
+□ Dr. [PI Name] - Principal Investigator review
+□ Dr. [Co-PI Name] - Co-Investigator review  
+□ [Director] - Final approval
+□ [Admin] - Budget verification
+□ [Team] - Feedback collection
+
+Internal Deadline: April 14, 2026
+External Deadline: April 15, 2026, 12:00 noon CST
+
+================================================================================
